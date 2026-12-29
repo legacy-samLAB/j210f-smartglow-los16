@@ -1,25 +1,21 @@
-# Smart Glow for Samsung Galaxy J2 2016 (`SM-J210F`)
+# Smart Glow App for Samsung Galaxy J2 2016 (`SM-J210F`)
 
-Enables the rear **Smart Glow (AN30259A)** LED ring on the **SM-J210F (`j2xlte`)** running LineageOS 16.0.
+Companion Android app with Quick Settings tiles to control the rear **Smart Glow (AN30259A)** LED ring on the **SM-J210F (`j2xlte`)** running LineageOS 16.0.
 
-## What's Included
+## Features
 
-- AN30259A kernel module
-- Background bridge and boot setup (SELinux Enforcing compatible)
-- Smart Glow app with Quick Settings tiles
-- `addon.d` script to keep it across ROM updates
+- Control Smart Glow LED ring colors and patterns
+- Quick Settings tiles for fast access
+- Works alongside the Smart Glow kernel module and bridge
+
+## Requirements
+
+- Samsung Galaxy J2 2016 (`SM-J210F` / `j2xlte`) on LineageOS 16.0
+- Smart Glow kernel module & bridge from [`anemia004/j210f-smartglow-kernel`](https://github.com/anemia004/j210f-smartglow-kernel)
 
 ## Installation
 
-1. Download the latest `SmartGlow-j2xlte-LOS16.zip` from **Releases**.
-2. Boot into TWRP recovery.
-3. Flash the ZIP.
-4. Reboot to system and open **Smart Glow**.
-
-## Credits
-
-- **[kebabenjoyer62](https://xdaforums.com/m/kebabenjoyer62.13520055/)** — Original `j3xlte` LineageOS 16.0 port used as the base.
-- **anemia004** — Smart Glow module, bridge, installer, and app.
+Install the APK from **Releases** (or flash the combined `SmartGlow-j2xlte-LOS16.zip` from the kernel repo).
 
 ## License
 
